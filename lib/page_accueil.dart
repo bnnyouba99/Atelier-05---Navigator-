@@ -16,7 +16,7 @@ class PageAccueil extends StatelessWidget {
           ],
         ),
       ),
-     ),
-    );
+    ),
+   );
   }
 }
